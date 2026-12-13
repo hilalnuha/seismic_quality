@@ -35,3 +35,20 @@ If you use this code, please cite:
   note    = {In press}
 }
 ```
+
+The weighted metric was first introduced in:
+
+> H. Nuha, B. Liu, M. Mohandes, and A. Al-Shaikhi, "A weighted metric for semi-blind seismic data quality assessment," in *Advances in Geophysics, Tectonics and Petroleum Geosciences (CAJG 2019)*, Advances in Science, Technology & Innovation, Springer, Cham, 2022, pp. 265–268. https://doi.org/10.1007/978-3-030-73026-0_61
+
+```bibtex
+@inproceedings{nuha2022weighted,
+  author    = {Nuha, Hilal and Liu, Bo and Mohandes, Mohamed and Al-Shaikhi, Ali},
+  title     = {A Weighted Metric for Semi-Blind Seismic Data Quality Assessment},
+  booktitle = {Advances in Geophysics, Tectonics and Petroleum Geosciences (CAJG 2019)},
+  series    = {Advances in Science, Technology \& Innovation},
+  publisher = {Springer, Cham},
+  year      = {2022},
+  pages     = {265--268},
+  doi       = {10.1007/978-3-030-73026-0_61}
+}
+```
